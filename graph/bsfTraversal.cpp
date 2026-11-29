@@ -51,3 +51,8 @@ int main(){
     
     return 0;
 }
+
+/* 
+TC : O(V+2E)
+SC:O(V+V)
+*/
